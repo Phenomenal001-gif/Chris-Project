@@ -37,7 +37,7 @@
     font-size: 1.5rem;
 }
 /* Responsiveness for mobile */
-@media (max-width: 768px) {
+@media (max-width: 768px) 
     /menu-toggle {
         display: flex;
 }
