@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(255, 208, 0);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0 ,0 ,0.5);
+    position: relative;
+}
+.logo{
+     font-weight: bold;
+     font-size: 1.5rem;
+     color: #333;
+     
+     }
+  .nav-links{
+    display: flex;
+    gap: 1.5rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color: green;
+    font-size: 0.95rem;
+}
+.nav-links a:hover{
+    color: white;
+}
+/*  Hover button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+/* Responsiveness for mobiles */
+@media (max-width: 768px) { 
+    .menu-toggle {
+         display: flex;
+     }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: gold;
+        flex-direction: column;
+        padding: 1rem 2rem;
+        box-shadow:  4px 6px rgba(0, 0, 0, 0.05);
+        gap: 1.5rem;
+        align-items: center;
+    }
+    .nav-links.active {
+       display: flex;
+    }
+}
+body {
+    background-image: url("madrid.bg.webp");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100%;
+    background-position: center;
+    color: #333;
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+}
+.simple-section {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 50px 20px;
+}
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.simple-section h2{
+    color: black;
+    font-size: 2.7rem;
+}
+.simple-section p{
+    color: black;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.button{
+    display: inline-block;
+    background-color: #333;
+    font-size: 1rem;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: green;
+}
+
+.simple-section1 {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border: 1px solid #ccc;
+    margin: 20px;
+}
+.services{
+    grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+    display: grid;
+    justify-content: center;
+    padding: 2rem 5%;
+    background-color: rgb(180, 243, 6);
+   gap: 20px;
+   } 
+
+   .services > .card {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: gold;
+   }
+.services h3{
+    color: black; 
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.services > h3,
+.services > p {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.form-selection{
+    padding: 2rem;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.form-selection form,
+.form-image{
+    /* Take 50% width minus gap and wide screens, stack at 100% below 300px */
+    flex: 1 1 300px;
+}
+
+.form-selection input,
+.form-section textarea
+.form-section button{
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+}
+
+/* 3. footer section (wraps cleanly on smaller screens */
+/* Responsive to mobile */
+footer {
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .menu-top {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: red;
+        flex-direction: column;
+        padding: 1rem 2rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+        gap: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+.simple-section1 {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    padding: 40px 20px;
+}
+
+.img-section {
+    /* add styles here */
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: blue;
+    font-size: 18px;
+}
+
+.social-link i {
+    font-size: 22px;
+}
+   
